@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.page {
+    width: 100vw;
+    height: 100vh;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page .todo {
+    width: 50%;
+    height: 600px;
+    background-color: #4CAF50;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: flex-start;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+.page .todo .input {
+    margin: 15px;
+}
+
+.page .todo .input h1 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.page .todo .input input {
+    width: 50%;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+}
+
+.page .todo .input input:focus {
+    outline: none;
+}
+
+.page .todo .input button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.page .todo .input button:hover {
+    background-color: lightgray;
+}
+
+.page .todo #task-list {
+    list-style: none;
+    padding: 15px;
+    flex-grow: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+
+.page .todo #task-list li {
+    padding: 10px;
+    font-size: 1.2rem;
+    background-color: white;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.page .todo #task-list li.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.page .todo #task-list li:hover {
+    background-color: lightgray;
+}
+
+.page .todo #task-list li input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.page .todo #task-list li div {
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.page .todo #task-list li button {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+.page .todo .buttons {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.page .todo .buttons button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.page .todo .buttons button:hover {
+    background-color: lightgray;
+}
+
+@media (max-width: 768px) {
+    .page .todo {
+        width: 90%;
+    }
+    body {
+        align-items: flex-start;
+    }
+
+}
